@@ -375,7 +375,7 @@ fun SettingsScreen(
                             color = TextPrimary
                         )
                         Text(
-                            text = "AquaMate will only notify you between wake and sleep hours",
+                            text = "Water reminders will only notify you between wake and sleep hours",
                             fontSize = 11.sp,
                             color = TextSecondary
                         )
@@ -492,7 +492,7 @@ fun SettingsScreen(
                     Spacer(modifier = Modifier.height(6.dp))
 
                     Text(
-                        text = "For uninterrupted reminders when your Nothing Phone (3a) screen is off, set AquaMate to 'Unrestricted' battery usage in Nothing OS App Info settings.",
+                        text = "For uninterrupted reminders when your Nothing Phone (3a) screen is off, set RemindMe to 'Unrestricted' battery usage in Nothing OS App Info settings.",
                         fontSize = 12.sp,
                         color = TextSecondary,
                         lineHeight = 17.sp

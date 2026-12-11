@@ -123,7 +123,7 @@ fun HomeScreen(
             ) {
                 Column {
                     Text(
-                        text = "AquaMate",
+                        text = "Hydration",
                         fontSize = 26.sp,
                         fontWeight = FontWeight.Bold,
                         color = TextPrimary,
@@ -194,7 +194,7 @@ fun HomeScreen(
                                 color = TextPrimary
                             )
                             Text(
-                                text = "Allow AquaMate to gently remind you to drink water.",
+                                text = "Allow RemindMe to gently remind you to drink water.",
                                 fontSize = 11.sp,
                                 color = TextSecondary
                             )

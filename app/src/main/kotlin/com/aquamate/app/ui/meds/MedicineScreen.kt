@@ -204,7 +204,7 @@ fun MedicineScreen(
                         )
                         Spacer(modifier = Modifier.width(10.dp))
                         Text(
-                            text = "AquaMate is a personal schedule reminder only. Always follow the exact prescription given by your doctor or pharmacist.",
+                            text = "RemindMe is a personal schedule reminder only. Always follow the exact prescription given by your doctor or pharmacist.",
                             fontSize = 11.sp,
                             lineHeight = 15.sp,
                             color = TextSecondary

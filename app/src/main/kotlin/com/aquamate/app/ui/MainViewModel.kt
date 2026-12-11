@@ -263,7 +263,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             NotificationHelper.showHydrationReminder(
                 context = app,
                 title = "Time to hydrate! 💧",
-                message = "This is a test notification from AquaMate. Your hydration rhythm is on track!",
+                message = "This is a test notification from RemindMe. Your hydration rhythm is on track!",
                 glassSizeMl = prefs.glassSizeMl
             )
         }
